@@ -53,3 +53,24 @@ Don't worry, tracking down false positive bans was at the core of design. Genera
 In recent versions AB-Solution and Skynet have been working together for better integration. Skynet now offloads some malware website blocking to AB-Solution to prevent false positives from sites based on shared hosting where IP based blocking may cause false positives.
 
 To remove this error and enable "Plus Content", under the "b" option in AB-Solution select the option "Use additional hosts files"
+
+<br><br>
+
+### NTP Failed To Start
+
+Skynet relies on NTP starting on boot for accurate logging, in the event NTP fails to start in the first 5 minutes of the boot process, Skynet will abort startup.
+
+<br><br>
+
+### IPSet Version Not Supported
+
+Skynet relies on features from IPSet v6.x This means unfortunately any devices older then the AC56U are not supported as they use an older kernel which doesn't support IPSet v6.x
+
+<br><br>
+
+### IPSet Extensions Not Enabled
+
+Skynet relies on IPSet functionality in Merlin-WRT and Johns fork that was added around August 2017, that means the minimum supported versions are 380.68 / V26E3 respectively.
+
+
+

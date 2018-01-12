@@ -72,5 +72,10 @@ Skynet relies on features from IPSet v6.x This means unfortunately any devices o
 
 Skynet relies on IPSet functionality in Merlin-WRT and Johns fork that was added around August 2017, that means the minimum supported versions are 380.68 / V26E3 respectively.
 
+<br><br>
+
+### Problem With USB Install Location
+
+Upon executing commands, Skynet will check if the install directory exists and is writable, if either test fails Skynet will abort execution.
 
 

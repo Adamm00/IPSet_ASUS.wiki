@@ -12,11 +12,11 @@ This warning should generally disappear within 60 seconds. Skynet has a built in
 
 ### Application.exe or Website.com Is Blocked
 
-Don't worry, tracking down false positive bans was at the core of design. Generally speaking you can follow these steps to find (and unban) anything incorrectly on your Blacklist!
+Don't worry, tracking down false positive bans was at the core of design. Generally speaking you can follow these steps to find (and whitelist) anything incorrectly on your Blacklist!
 
-1. Enable Debug Mode via the installer;
+1. Enable Debug Mode;
 
-`sh /jffs/scripts/firewall install`
+`sh /jffs/scripts/firewall settings debugmode enable`
 
 <br>
 
@@ -36,7 +36,7 @@ Don't worry, tracking down false positive bans was at the core of design. Genera
 
 <br>
 
-5. Double check the IP is not actually something that should be banned, use a search tool like alienvault.
+5. Double check the IP is not actually something that should be banned, use a search tool like alienvault. If its related to a domain additional "Associated Domain" information should be printed beneath the log.
 
 `https://otx.alienvault.com/indicator/ip/175.115.37.52/`
 
@@ -48,11 +48,11 @@ Don't worry, tracking down false positive bans was at the core of design. Genera
 
 <br><br>
 
-### AB-Solution Plus Content Failed
+### Diversion Plus Content Failed
 
-In recent versions AB-Solution and Skynet have been working together for better integration. Skynet now offloads some malware website blocking to AB-Solution to prevent false positives from sites based on shared hosting where IP based blocking may cause false positives.
+In recent versions Diversion and Skynet have been working together for better integration. Skynet now offloads some malware website blocking to Diversion to prevent false positives from sites based on shared hosting where IP based blocking may cause false positives.
 
-To remove this error and enable "Plus Content", under the "b" option in AB-Solution select the option "Use additional hosts files"
+To remove this error and enable "Plus Content", under the "b" option in Diversion select the option "Use additional hosts files"
 
 <br><br>
 

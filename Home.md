@@ -78,4 +78,20 @@ Skynet relies on IPSet functionality in Merlin-WRT and Johns fork that was added
 
 Upon executing commands, Skynet will check if the install directory exists and is writable, if either test fails Skynet will abort execution.
 
+<br><br>
 
+### Conflicting Script Detected
+
+Having some scripts installed will give Skynet users a warning that they could cause compatibility issues as they mimic certian functionality. You should remove these scripts to continue using Skynet.
+
+<br><br>
+
+### Internet Connectivity Error
+
+Skynet will check your connection during certain functions to make sure you have online connectivity. If it fails 4 times within 30 seconds Skynet will exit.
+
+<br><br>
+
+### List Content Error Detected
+
+Skynet will validate content during processing to make sure it is correctly formatted. Use the default lists for reference.

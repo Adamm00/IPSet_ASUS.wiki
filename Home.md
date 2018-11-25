@@ -95,3 +95,9 @@ Skynet will check your connection during certain functions to make sure you have
 ### List Content Error Detected
 
 Skynet will validate content during processing to make sure it is correctly formatted. Use the default lists for reference.
+
+<br><br>
+
+### Rule Integrity Violation
+
+Skynet frequently checks the integrity of it's IPTables rules and IPSets. If any issues are detected Skynet will restart the firewall service to flush the bad rules.

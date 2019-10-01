@@ -14,9 +14,9 @@ This warning should generally disappear within 60 seconds. Skynet has a built in
 
 Don't worry, tracking down false positive bans was at the core of design. Generally speaking you can follow these steps to find (and whitelist) anything incorrectly on your Blacklist!
 
-1. Enable Debug Mode;
+1. Enable Logging;
 
-`sh /jffs/scripts/firewall settings debugmode enable`
+`sh /jffs/scripts/firewall settings logmode enable`
 
 <br>
 

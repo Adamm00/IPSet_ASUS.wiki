@@ -101,3 +101,9 @@ Skynet will validate content during processing to make sure it is correctly form
 ### Rule Integrity Violation
 
 Skynet frequently checks the integrity of it's IPTables rules and IPSets. If any modifications are detected Skynet will restart the firewall service to flush the bad rules.
+
+<br><br>
+
+### /jffs/scripts/firewall: line 1: arithmetic syntax error
+
+This error usually indicates your config file is empty (sometimes caused by a USB device going bad). You can rerun the install command to reconfigure Skynet.

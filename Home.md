@@ -21,8 +21,6 @@ Skynet v9 combines IPv4 blocking, managed threat feeds and traffic visibility wi
 | **[Command reference](https://github.com/Adamm00/IPSet_ASUS/blob/master/docs/user-guide.md)** | All CLI commands and detailed operating notes. |
 | **[Troubleshooting](https://github.com/Adamm00/IPSet_ASUS/blob/master/docs/troubleshooting.md)** | Common symptoms, diagnostics and reporting a problem. |
 
-The user guide is maintained alongside the source code so documentation changes can be reviewed with each release. This wiki is the starting point for those guides.
-
 ## Updating Skynet
 
 Existing users can update directly:
@@ -55,7 +53,7 @@ Run `firewall debug info` when investigating a problem. Include your router mode
 <details>
 <summary>Following a link from older documentation?</summary>
 
-These headings preserve links from previous versions of this wiki. Use the current guides for v9 behaviour.
+For older error messages, follow the guidance below.
 
 ### Lock File Detected
 
